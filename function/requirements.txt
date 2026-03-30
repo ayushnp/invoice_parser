@@ -1,0 +1,6 @@
+google-cloud-storage
+google-genai
+gspread
+google-auth
+pypdf2
+functions-framework
